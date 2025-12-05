@@ -1,0 +1,14 @@
+C:\Users\Azarnasr\source\repos\MessDoktorListesi\MessDoktorListesi\bin\Debug\MessDoktorListesi.exe.config
+C:\Users\Azarnasr\source\repos\MessDoktorListesi\MessDoktorListesi\bin\Debug\MessDoktorListesi.exe
+C:\Users\Azarnasr\source\repos\MessDoktorListesi\MessDoktorListesi\bin\Debug\MessDoktorListesi.pdb
+C:\Users\Azarnasr\source\repos\MessDoktorListesi\MessDoktorListesi\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Azarnasr\source\repos\MessDoktorListesi\MessDoktorListesi\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Azarnasr\source\repos\MessDoktorListesi\MessDoktorListesi\obj\Debug\MessDoktorListesi.csproj.AssemblyReference.cache
+C:\Users\Azarnasr\source\repos\MessDoktorListesi\MessDoktorListesi\obj\Debug\MessDoktorListesi.Form1.resources
+C:\Users\Azarnasr\source\repos\MessDoktorListesi\MessDoktorListesi\obj\Debug\MessDoktorListesi.Properties.Resources.resources
+C:\Users\Azarnasr\source\repos\MessDoktorListesi\MessDoktorListesi\obj\Debug\MessDoktorListesi.csproj.GenerateResource.cache
+C:\Users\Azarnasr\source\repos\MessDoktorListesi\MessDoktorListesi\obj\Debug\MessDoktorListesi.csproj.CoreCompileInputs.cache
+C:\Users\Azarnasr\source\repos\MessDoktorListesi\MessDoktorListesi\obj\Debug\MessDokt.F9CB9027.Up2Date
+C:\Users\Azarnasr\source\repos\MessDoktorListesi\MessDoktorListesi\obj\Debug\MessDoktorListesi.exe
+C:\Users\Azarnasr\source\repos\MessDoktorListesi\MessDoktorListesi\obj\Debug\MessDoktorListesi.pdb
+C:\Users\Azarnasr\source\repos\MessDoktorListesi\MessDoktorListesi\obj\Debug\MessDoktorListesi.exe.config
